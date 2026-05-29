@@ -135,7 +135,7 @@ async function fetchTokensAndNativeWalletData(address, chain) {
             transactions: transactions
         };
     } catch (error) {
-        throw new Error(`Failed to fetch wallet data for ${coinType}: ${error.message}`);
+        throw new Error(`Failed to fetch wallet data for ${coinSymbol}: ${error.message}`);
     }
 }
 

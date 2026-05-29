@@ -5,6 +5,7 @@ const deleteUser = require('./delete');
 const updateEmail = require('./update/updateEmail');
 const updatePassword = require('./update/updatePassword');
 const updatePreferences = require('./update/updatePreferences');
+const User = require('../../models/userModel');
 
 module.exports = {
   register,
